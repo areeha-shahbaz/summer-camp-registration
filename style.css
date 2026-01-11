@@ -1,0 +1,144 @@
+/* Reset basic spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Page background */
+body {
+    background-color: #f4f7fb;
+    padding: 30px;
+}
+
+/* Form container */
+form {
+    background-color: #ffffff;
+    max-width: 900px;
+    margin: auto;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Headings */
+h1 {
+    text-align: center;
+    color: #1e3a8a;
+    margin: 20px 0;
+}
+
+h2, h3 {
+    color: #1e40af;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+/* Horizontal line */
+hr {
+    margin: 15px 0;
+}
+
+/* Paragraph spacing */
+p {
+    margin: 12px 0;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Inputs and textarea */
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+input[type="tel"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* Textarea resize */
+textarea {
+    resize: vertical;
+}
+
+/* Fieldset styling */
+fieldset {
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+legend {
+    font-weight: bold;
+    color: #1e40af;
+}
+
+/* Radio buttons spacing */
+input[type="radio"] {
+    margin-left: 10px;
+    margin-right: 5px;
+}
+
+/* Signature canvas */
+.signature-pad {
+    border: 2px dashed #1e40af;
+    border-radius: 5px;
+    margin-top: 10px;
+    background-color: #fafafa;
+}
+
+/* Clear button */
+.clear-button {
+    display: inline-block;
+    margin-top: 8px;
+    color: #dc2626;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.clear-button:hover {
+    text-decoration: underline;
+}
+
+/* Submit button */
+.submit-button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-top: 25px;
+    background-color: #2563eb;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background-color: #1e40af;
+}
+
+/* Image styling */
+img {
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    form {
+        padding: 20px;
+    }
+
+    textarea {
+        columns: 40;
+    }
+}
